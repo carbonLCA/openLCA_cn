@@ -1,0 +1,5 @@
+/node_modules/
+/dist/
+/images/background_start_page.jpg
+/cache/
+olca-completions.json

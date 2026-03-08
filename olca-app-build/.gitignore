@@ -1,0 +1,7 @@
+__pycache__/
+
+# IDE settings
+/.idea
+/tmp
+*.iml
+*.list
