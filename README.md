@@ -1,176 +1,41 @@
-# openLCA
-This repository contains the source code of [openLCA](http://openlca.org).
-openLCA is a Java application that runs on the Eclipse Rich Client Platform
-([Eclipse RCP](http://wiki.eclipse.org/index.php/Rich_Client_Platform)). This
-project depends on the [olca-modules](https://github.com/GreenDelta/olca-modules)
-project which is a plain [Maven](http://maven.apache.org/) project that contains
-the core functionalities of openLCA (e.g. the model, database access,
-calculations, data exchange, and database updates).
+# openLCA 中文版 (openLCA Chinese Edition)
 
-This repository has the following sub-projects:
+本项目提供 **openLCA 的专业中文汉化版本**，对官方版本的界面进行了完整的中文翻译与优化，方便中文用户学习和使用生命周期评价（LCA）软件。
 
-* [olca-app](./olca-app): contains the source code of the openLCA RCP
-  application.
-* [olca-app-build](./olca-app-build): contains the build scripts for compiling
-  openLCA and creating the installers for Windows, Linux, and macOS.
-* [olca-app-html](./olca-app-html): contains the source code for the HTML views
-  in openLCA (like the start page or the report views).
-* [olca-refdata](./olca-refdata): contains the current reference data (units,
-  quantities, and flows) that are packaged with openLCA.
+本项目 **完全开源、永久免费**。
 
-See also the README files that are contained in these sub-projects.
+---
 
-## Building from source
-openLCA is an Eclipse RCP application with parts of the user interface written
-in HTML5 and JavaScript. To compile it from source you need to have the
-following tools installed:
+## 项目简介
 
-* [Git](https://git-scm.com/) (optional)
-* a [Java Development Kit >= v21](https://adoptium.net)
-* [Maven](http://maven.apache.org/)
-* the [Eclipse package for RCP developers](https://www.eclipse.org/downloads/packages/)
-* [Node.js](https://nodejs.org/)
+openLCA 是全球广泛使用的生命周期评价（Life Cycle Assessment, LCA）软件之一，由 GreenDelta 开发和维护。
 
-When you have these tools installed you can build the application from source
-via the following steps:
+本仓库提供：
 
-#### Install the openLCA core modules
-The core modules contain the application logic that is independent from the user
-interface and can be also used in other applications. These modules are plain
-Maven projects and can be installed via `mvn install`. See the
-[olca-modules](https://github.com/GreenDelta/olca-modules) repository for more
-information.
+- openLCA 官方版本的 **专业中文汉化**
+- 对中文环境的界面显示优化
+- 对中文用户更加友好的使用体验
 
-#### Get the source code of the application
-We recommend to use Git to manage the source code but you can also download
-the source code as a [zip file](https://github.com/GreenDelta/olca-app/archive/master.zip).
-Create a development directory (the path should not contain whitespaces):
+本项目适用于：
 
-```bash
-mkdir olca
-cd olca
-```
+- 生命周期评价（LCA）研究
+- 产品碳足迹（Carbon Footprint）计算
+- 环境影响评价（LCIA）
+- 高校教学与科研
+- 企业碳管理与碳核算
 
-and get the source code:
+---
 
-```bash
-git clone https://github.com/GreenDelta/olca-app.git
-```
+## 项目特点
 
-Your development directory should now look like this:
+- 🌏 **专业中文汉化**
+- 🧩 **基于 openLCA 官方版本**
+- 🆓 **完全开源免费**
+- 🔧 **保持与官方版本兼容**
+- 📚 **适用于教学、科研和工业应用**
 
-```
-olca-app
-  .git
-  olca-app
-  olca-app-build
-  olca-app-html
-  olca-refdata
-  ...
-```
+---
 
-#### Building the HTML pages
-To build the HTML pages of the user interface navigate to the
-[olca-app-html](./olca-app-html) folder:
+## 下载
 
-```bash
-cd olca-app/olca-app-html
-```
-
-Then install the Node.js modules via [npm](https://www.npmjs.com/) (npm is a
-package manager that comes with your Node.js installation):
-
-```
-npm install
-```
-
-This also installs a local version of `webpack` which is used to create the
-distribution package. The build of this package can be invoked via:
-
-```bash
-npm run build
-```
-
-The output is generated in the `dist` folder of this directory and packaged
-into a zip file that is copied to the `../olca-app/html` folder.
-
-#### Prepare the Eclipse workspace
-Download the current Eclipse package for RCP and RAP developers (to have
-everything together you can extract it into your development directory). Create
-a workspace directory in your development directory (e.g. under the eclipse
-folder to have a clean structure):
-
-```
-eclipse
-  ...
-  workspace
-olca-app
-  .git
-  olca-app
-  olca-app-build
-  olca-app-html
-  olca-app-refdata
-  ...
-```
-
-After this, open Eclipse and select the created workspace directory. Import the
-projects into Eclipse via `Import > General > Existing Projects into Workspace`
-(select the `olca/olca-app` directory). You should now see the `olca-app`,
-`olca-app-build`, projects in your Eclipse workspace.
-
-#### Loading the target platform
-The file `platform.target` in the `olca-app` project contains the definition of
-the [target platform](https://help.eclipse.org/oxygen/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fconcepts%2Ftarget.htm)
-of the openLCA RCP application. Just open the file with the `Target Editor`
-and click on `Set as target platform` on the top right of the editor.
-
-This will download the resources of the target platform into your local
-workspace and, thus, may take a while. Unfortunately, setting up and
-configuring Eclipse can be quite challenging. If you get errors like
-`Unable locate installable unit in target definition`,
-[this discussion](https://stackoverflow.com/questions/10547007/unable-locate-installable-unit-in-target-definition)
-may help.
-
-#### Copy the Maven modules
-Go back to the command line and navigate to the
-`olca-app/olca-app` folder:
-
-```bash
-cd olca-app/olca-app
-```
-
-and run
-
-```bash
-mvn package
-```
-
-This will copy the installed openLCA core modules and dependencies (see above)
-to the folder `olca-app/olca-app/libs`.
-
-#### Test the application
-Refresh your Eclipse workspace (select all and press `F5`). Open the file
-[olca-app/openLCA.product](./olca-app/openLCA.product) within  Eclipse and click
-on the run icon inside the `openLCA.product` tab. openLCA should now start.
-
-If you want to build an installable product, see the description in the
-[olca-app-build](./olca-app-build) sub-project or simply use the Eclipse export
-wizard (Export/Eclipse product).
-
-#### Build the database templates
-The openLCA application contains database templates that are used when the user
-creates a new database (empty, with units, or with all reference data). There
-is a Maven project `olca-refdata` that creates these database templates and
-copies them to the `olca-app/olca-app/db_templates` folder from which openLCA
-loads these templates. To build the templates, navigate to the refdata project
-and run the build:
-
-```bash
-cd olca-app/olca-refdata
-mvn package
-```
-
-## License
-Unless stated otherwise, all source code of the openLCA project is licensed
-under the [Mozilla Public License, v. 2.0](http://mozilla.org/MPL/2.0/). Please
-see the LICENSE.txt file in the root directory of the source code.
+请在仓库的 **Releases** 页面下载编译好的安装包：
