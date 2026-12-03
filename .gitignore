@@ -1,9 +1,0 @@
-﻿# Minimal ignore for build outputs
-/target/
-/bin/
-/out/
-/build/
-**/*.class
-*.log
-*.tmp
-.DS_Store

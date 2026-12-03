@@ -1,7 +1,0 @@
-Manifest-Version: 1.0
-Bundle-ManifestVersion: 2
-Bundle-Name: Eclipse Workbench Chinese (Simplified) Fragment
-Bundle-SymbolicName: org.eclipse.ui.workbench.nl_zh
-Bundle-Version: 2.6.1
-Fragment-Host: org.eclipse.ui.workbench
-Bundle-RequiredExecutionEnvironment: JavaSE-21

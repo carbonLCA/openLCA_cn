@@ -1,7 +1,0 @@
-Manifest-Version: 1.0
-Bundle-ManifestVersion: 2
-Bundle-Name: JFace Chinese (Simplified) Fragment
-Bundle-SymbolicName: org.eclipse.jface.nl_zh
-Bundle-Version: 2.6.1
-Fragment-Host: org.eclipse.jface
-Bundle-RequiredExecutionEnvironment: JavaSE-21

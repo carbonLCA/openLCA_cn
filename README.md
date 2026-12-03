@@ -1,41 +1,28 @@
-# openLCA 中文版 (openLCA Chinese Edition)
+# openLCA 简体中文版
 
-本项目提供 **openLCA 的专业中文汉化版本**，对官方版本的界面进行了完整的中文翻译与优化，方便中文用户学习和使用生命周期评价（LCA）软件。
+本项目基于 openLCA，提供简体中文界面。2.7.1 版默认使用简体中文，可在首选项中切换到英语。
 
-本项目 **完全开源、永久免费**。
+## 下载 2.7.1
 
----
+进入发布页，展开对应版本的 **Assets（附件）**，按操作系统选择文件。 [查看发布版本](https://github.com/carbonLCA/openLCA_cn/releases)
 
-## 项目简介
+| 用途 | 文件 |
+| --- | --- |
+| Windows x64 安装版 | `openLCA-2.7.1-zh-CN-Windows-x64-Setup.exe` |
+| Windows x64 免安装版 | `openLCA-2.7.1-zh-CN-Windows-x64.zip` |
+| macOS x64 | `openLCA-2.7.1-zh-CN-macOS-Intel-x64.tar.gz` |
+| 2.7.1 对应源码 | `openLCA-2.7.1-zh-CN-source.zip` |
+| 下载校验 | `SHA256SUMS.txt` |
 
-openLCA 是全球广泛使用的生命周期评价（Life Cycle Assessment, LCA）软件之一，由 GreenDelta 开发和维护。
+2.7.1 源码请下载表中列出的源码 ZIP。GitHub 自动生成的 **Source code** 归档对应的是发布标签下的仓库内容。
 
-本仓库提供：
+## 安装与语言
 
-- openLCA 官方版本的 **专业中文汉化**
-- 对中文环境的界面显示优化
-- 对中文用户更加友好的使用体验
+- **Windows x64**。运行安装版，或将免安装版完整解压后打开 `openLCA.exe`。安装版未做数字签名。
+- **macOS x64**。解压后将 `openLCA.app` 拖到「应用程序」。该构建尚未在 Mac 实机运行测试，也未做 Apple 签名和公证。
+- 发行包内置 Java 25。需要切换语言时，在 **文件 → 首选项 → 设置 → 语言** 中选择目标语言，应用后重启客户端。
 
-本项目适用于：
+## 历史版本与许可
 
-- 生命周期评价（LCA）研究
-- 产品碳足迹（Carbon Footprint）计算
-- 环境影响评价（LCIA）
-- 高校教学与科研
-- 企业碳管理与碳核算
-
----
-
-## 项目特点
-
-- 🌏 **专业中文汉化**
-- 🧩 **基于 openLCA 官方版本**
-- 🆓 **完全开源免费**
-- 🔧 **保持与官方版本兼容**
-- 📚 **适用于教学、科研和工业应用**
-
----
-
-## 下载
-
-请在仓库的 **Releases** 页面下载编译好的安装包：
+- [openLCA 2.6.1 中文版](https://github.com/carbonLCA/openLCA_cn/releases/tag/v2.6.1-cn)
+- 上游项目由 GreenDelta 维护。客户端源码采用 MPL-2.0，完整许可和第三方声明随对应发布文件提供。 [openLCA 上游项目](https://github.com/GreenDelta/olca-app)
